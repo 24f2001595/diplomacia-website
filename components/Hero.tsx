@@ -61,7 +61,7 @@ export default function Hero() {
 
                 <div className="overflow-hidden mb-6">
                     <p className="text-accent uppercase tracking-[0.5em] text-xs md:text-sm animate-fade-in-up">
-                        Presenting
+                        Presenting • IITM BS Society
                     </p>
                 </div>
 
